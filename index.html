@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valinbox - Most Accurate Bulk Email Verification Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background-color: #111827; /* Dark Gray */
+            background-image: radial-gradient(at 27% 37%, hsla(215, 96%, 62%, 0.3) 0px, transparent 50%),
+                              radial-gradient(at 97% 21%, hsla(245, 96%, 64%, 0.3) 0px, transparent 50%),
+                              radial-gradient(at 82% 99%, hsla(264, 96%, 61%, 0.3) 0px, transparent 50%);
+        }
+        .glass-card {
+            background: rgba(31, 41, 55, 0.5); /* gray-800 with opacity */
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .feature-icon {
+            background-color: #4f46e5; /* Indigo */
+        }
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-white antialiased">
+
+    <!-- Header -->
+    <header class="container mx-auto px-6 py-4 sticky top-0 z-50 bg-gray-900/50 backdrop-blur-md">
+        <div class="flex items-center justify-between">
+            <div class="text-2xl font-bold">
+                <a href="/">Valinbox</a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-6">
+                 <a href="#features" class="text-gray-300 hover:text-white transition-colors">Features</a>
+                 <a href="use-cases.php" class="text-gray-300 hover:text-white transition-colors">Use Cases</a>
+                 <a href="#compare" class="text-gray-300 hover:text-white transition-colors">Compare</a>
+                 <a href="#reviews" class="text-gray-300 hover:text-white transition-colors">Reviews</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="login" class="text-gray-300 hover:text-white transition-colors">Log in</a>
+                <a href="register" class="bg-indigo-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-500/20">
+                    Get Free Credits
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-800/90 backdrop-blur-sm">
+        <a href="#features" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Features</a>
+        <a href="use-cases.php" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Use Cases</a>
+        <a href="#compare" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Compare</a>
+        <a href="#reviews" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Reviews</a>
+        <a href="login" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Log In</a>
+        <a href="register" class="block py-2 px-4 text-sm text-gray-200 hover:bg-gray-700">Get Free Credits</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="container mx-auto px-6 pt-16 pb-12 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                The Most Accurate Email Validation Service
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8">
+                Valinbox cleans invalid, temporary & unsafe email addresses from your list. Protect your sender reputation and improve deliverability.
+            </p>
+            <div class="flex justify-center items-center gap-4">
+                 <a href="register" class="bg-indigo-600 text-white font-semibold px-8 py-4 rounded-lg hover:bg-indigo-700 transition-colors inline-block shadow-lg shadow-indigo-500/30">
+                    Try Now With Free Credits
+                </a>
+            </div>
+            <p class="mt-4 text-sm text-gray-400">Registration takes 30 seconds. No credit card required.</p>
+
+            <!-- Mockup UI -->
+            <div class="mt-16 max-w-4xl mx-auto">
+                <div class="glass-card rounded-xl shadow-2xl p-4">
+                    <div class="flex items-center justify-between p-2 rounded-t-lg">
+                         <div class="flex space-x-1.5">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                         <div class="text-sm text-gray-400">/ v1 / validate-bulk</div>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg mt-2">
+                        <div class="flex flex-col sm:flex-row items-center gap-4">
+                            <input type="email" value="contact@valinbox.com" class="w-full bg-gray-800/60 border border-gray-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" readonly>
+                            <button class="w-full sm:w-auto bg-indigo-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-indigo-700 transition-colors flex-shrink-0">
+                                Validate
+                            </button>
+                        </div>
+                        
+                        <!-- API Response Simulation -->
+                        <div class="mt-6 text-left font-mono text-sm text-gray-300 bg-black/30 p-4 rounded-lg overflow-x-auto">
+                            <pre><code>{
+    "email": "contact@valinbox.com",
+    "status": "<span class="text-green-400">valid</span>",
+    "score": "<span class="text-green-400">0.98</span>",
+    "is_role_account": { "value": <span class="text-sky-400">true</span> },
+    "is_free_account": { "value": <span class="text-sky-400">false</span> },
+    "is_disposable": { "value": <span class="text-sky-400">false</span> },
+    "is_catch_all": { "value": <span class="text-sky-400">false</span> },
+    "did_you_mean": null
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 scroll-mt-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Elevate Your Business With Powerful Features</h2>
+                    <p class="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">Get the most accurate results with our advanced verification technology.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold">Highest Accuracy</h3>
+                        <p class="mt-2 text-gray-300">Our multi-layered verification process ensures you get the most reliable results, reducing bounce rates to a minimum.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold">Temporary Email Detection</h3>
+                        <p class="mt-2 text-gray-300">Automatically detect and flag disposable email addresses to keep your list clean and valuable.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300">
+                         <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                        </div>
+                        <h3 class="mt-6 text-xl font-bold">Catch-All Server Detection</h3>
+                        <p class="mt-2 text-gray-300">Identify domains that accept all emails, helping you segment your lists for better campaign performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Use Cases Section -->
+        <section id="use-cases" class="py-20 scroll-mt-20 bg-gray-900/30">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Flexible Solutions for Every Team</h2>
+                    <p class="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">From marketers to developers, clean email lists are crucial for success.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Use Case 1: Marketers -->
+                    <div class="glass-card p-6 rounded-xl text-center">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center mx-auto">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Email Marketers</h3>
+                        <p class="mt-2 text-sm text-gray-300">Boost campaign ROI by lowering bounce rates and improving your sender reputation.</p>
+                    </div>
+                    <!-- Use Case 2: Sales -->
+                    <div class="glass-card p-6 rounded-xl text-center">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Sales Teams</h3>
+                        <p class="mt-2 text-sm text-gray-300">Verify prospect lists to maximize connection rates and focus on real leads.</p>
+                    </div>
+                    <!-- Use Case 3: Agencies -->
+                    <div class="glass-card p-6 rounded-xl text-center">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Lead Gen Agencies</h3>
+                        <p class="mt-2 text-sm text-gray-300">Deliver high-quality, verified leads to your clients to ensure satisfaction.</p>
+                    </div>
+                    <!-- Use Case 4: Developers -->
+                     <div class="glass-card p-6 rounded-xl text-center">
+                        <div class="w-12 h-12 feature-icon rounded-lg flex items-center justify-center mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-lg font-bold">Developers & SaaS</h3>
+                        <p class="mt-2 text-sm text-gray-300">Use our robust API to prevent fake sign-ups and protect your application.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-10">
+                    <a href="use-cases.php" class="text-indigo-400 font-semibold hover:text-indigo-300 transition-colors">
+                        Learn More About Use Cases &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitor Comparison Section -->
+        <section id="compare" class="py-20 scroll-mt-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Are We Better Than Competitors?</h2>
+                    <p class="mt-4 text-lg text-gray-300 max-w-3xl mx-auto">Don't take our word for it. We encourage you to test our accuracy against any other service. Here’s what to look for.</p>
+                </div>
+                <div class="glass-card rounded-xl shadow-2xl overflow-hidden">
+                    <table class="w-full text-left comparison-table">
+                        <thead>
+                            <tr class="bg-gray-900/50">
+                                <th class="p-4 font-semibold">Testing Guide</th>
+                                <th class="p-4 font-semibold">Other Verifiers</th>
+                                <th class="p-4 font-semibold text-indigo-400">Valinbox Performance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Verify Microsoft emails (Outlook, Hotmail)</td>
+                                <td>Very strict policy, often marked as "unknown" or "risky".</td>
+                                <td class="text-green-400 font-semibold">Accurate verification with high confidence.</td>
+                            </tr>
+                            <tr>
+                                <td>Verify Yahoo emails</td>
+                                <td>Often marked as catch-all or invalid by others.</td>
+                                <td class="text-green-400 font-semibold">Accurate live validation for Yahoo addresses.</td>
+                            </tr>
+                            <tr>
+                                <td>Detect temporary emails (e.g., TempMail)</td>
+                                <td>Limited detection, many disposable providers get through.</td>
+                                <td class="text-green-400 font-semibold">Our database is constantly updated to detect the latest providers.</td>
+                            </tr>
+                            <tr>
+                                <td>Refunds for "unknown" results</td>
+                                <td>Credits often consumed for uncertain results.</td>
+                                <td class="text-green-400 font-semibold">We don't charge credits for "unknown" statuses. Fair billing guaranteed.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Reviews Section -->
+        <section id="reviews" class="py-20 scroll-mt-20">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Trusted by Hundreds of Businesses</h2>
+                    <p class="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">Valinbox has a 4.9/5.0 rating across G2, TrustPilot, and Capterra.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Review 1 -->
+                    <div class="glass-card p-8 rounded-xl">
+                        <p class="text-gray-300">"The platform's speed and accuracy are wonderful! The UI/UX is pleasing and the usage limits are generous. Most importantly, support is very responsive."</p>
+                        <div class="flex items-center mt-6">
+                            <img class="w-12 h-12 rounded-full" src="https://placehold.co/100x100/7e22ce/ffffff?text=AP" alt="Anton Paul">
+                            <div class="ml-4">
+                                <p class="font-bold">Anton Paul</p>
+                                <p class="text-sm text-gray-400">Reviewed on TrustPilot</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Review 2 -->
+                    <div class="glass-card p-8 rounded-xl">
+                        <p class="text-gray-300">"Valinbox gives very detailed information and a quality score for each email, which helps me filter my list and achieve the best results. Plus, it does not charge for unknown results!"</p>
+                         <div class="flex items-center mt-6">
+                            <img class="w-12 h-12 rounded-full" src="https://placehold.co/100x100/1e40af/ffffff?text=TS" alt="Tigran S.">
+                            <div class="ml-4">
+                                <p class="font-bold">Tigran S.</p>
+                                <p class="text-sm text-gray-400">Reviewed on G2</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Review 3 -->
+                    <div class="glass-card p-8 rounded-xl">
+                        <p class="text-gray-300">"A game-changing solution for email verification. It has significantly reduced my bounce rates. It's cost-effective, user-friendly, and essential for any online business."</p>
+                         <div class="flex items-center mt-6">
+                            <img class="w-12 h-12 rounded-full" src="https://placehold.co/100x100/be185d/ffffff?text=RM" alt="Ranvir Mehta">
+                            <div class="ml-4">
+                                <p class="font-bold">Ranvir Mehta</p>
+                                <p class="text-sm text-gray-400">Reviewed on Capterra</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="py-20">
+             <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">You've read this far. Why not give it a try?</h2>
+                <p class="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">Start cleaning your email lists today and see the difference in your campaign results.</p>
+                 <a href="register" class="mt-8 bg-white text-indigo-600 font-semibold px-8 py-4 rounded-lg hover:bg-gray-200 transition-colors inline-block shadow-lg shadow-white/10">
+                    Get Started with Free Credits
+                </a>
+                <p class="mt-4 text-sm text-gray-400">No credit card required.</p>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-black/20 mt-16">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <p class="text-xl font-bold">Valinbox</p>
+                    <p class="text-gray-400 mt-1">&copy; <?php echo date("Y"); ?>. All rights reserved.</p>
+                </div>
+                 <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white">About</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Privacy</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Terms</a>
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                mobileMenu.classList.add('hidden'); // Close mobile menu on click
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
